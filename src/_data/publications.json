@@ -52,7 +52,10 @@
     "venue": "Journal of Mathematical Fluid Mechanics",
     "journal": "Journal of Mathematical Fluid Mechanics",
     "details": "Journal of Mathematical Fluid Mechanics 29, Article 5 (2027); published online 17 November 2026",
+    "citation": "J. Math. Fluid Mech. 29, 5 (2027)",
+    "publishedDate": "2026-11-17",
     "acceptedYear": 2026,
+    "doi": "10.1007/s00021-026-01071-0",
     "arxiv": "2607.16827",
     "links": [
       {
@@ -83,10 +86,7 @@
         "self": true,
         "url": "https://gantemur.github.io"
       }
-    ],
-    "citation": "J. Math. Fluid Mech. 29, 5 (2027)",
-    "publishedDate": "2026-11-17",
-    "doi": "10.1007/s00021-026-01071-0"
+    ]
   },
   {
     "id": "gantumur-projection-geometry-quasi-orthogonality-2026",
@@ -160,6 +160,76 @@
       {
         "id": "boldsaikhan-bolorkhuu",
         "name": "Boldsaikhan Bolorkhuu",
+        "self": false
+      },
+      {
+        "id": "tsogtgerel-gantumur",
+        "name": "Tsogtgerel Gantumur",
+        "self": true,
+        "url": "https://gantemur.github.io"
+      }
+    ]
+  },
+  {
+    "id": "bozorgnia-holst-kumar-kungurtsev-licht-gantumur-feec-control-2026",
+    "type": "preprint",
+    "title": "Optimal Control in Hilbert Complex Spaces with Finite Element Exterior Calculus",
+    "authorIds": [
+      "farid-bozorgnia",
+      "michael-holst",
+      "anshu-kumar",
+      "vyacheslav-kungurtsev",
+      "martin-licht",
+      "tsogtgerel-gantumur"
+    ],
+    "year": 2026,
+    "status": "preprint",
+    "category": "preprint",
+    "date": "2026-08-26",
+    "arxiv": "2608.25266",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.25266"
+      }
+    ],
+    "topicIds": [
+      "numerical-geometric-discretization"
+    ],
+    "featured": false,
+    "cv": {
+      "selected": false
+    },
+    "languages": [
+      "en"
+    ],
+    "cvInclude": true,
+    "source": "arXiv:2608.25266v1, submitted 2026-08-26 UTC by Vyacheslav Kungurtsev; arXiv metadata verified 2026-12-07",
+    "authors": [
+      {
+        "id": "farid-bozorgnia",
+        "name": "Farid Bozorgnia",
+        "self": false
+      },
+      {
+        "id": "michael-holst",
+        "name": "Michael Holst",
+        "self": false,
+        "url": "http://www.ccom.ucsd.edu/~mholst/"
+      },
+      {
+        "id": "anshu-kumar",
+        "name": "Anshu Kumar",
+        "self": false
+      },
+      {
+        "id": "vyacheslav-kungurtsev",
+        "name": "Vyacheslav Kungurtsev",
+        "self": false
+      },
+      {
+        "id": "martin-licht",
+        "name": "Martin Licht",
         "self": false
       },
       {
@@ -422,7 +492,10 @@
     "venue": "Zeitschrift für angewandte Mathematik und Physik",
     "journal": "Zeitschrift für angewandte Mathematik und Physik",
     "details": "77, Article 324 (2026)",
+    "citation": "Z. Angew. Math. Phys. 77, 324 (2026)",
+    "publishedDate": "2026-11-28",
     "acceptedYear": 2026,
+    "doi": "10.1007/s00033-026-02934-2",
     "arxiv": "2512.22436",
     "links": [
       {
@@ -458,10 +531,7 @@
         "self": true,
         "url": "https://gantemur.github.io"
       }
-    ],
-    "citation": "Z. Angew. Math. Phys. 77, 324 (2026)",
-    "publishedDate": "2026-11-28",
-    "doi": "10.1007/s00033-026-02934-2"
+    ]
   },
   {
     "id": "gantumur-chebyshev-sylvester-2025",
@@ -732,6 +802,7 @@
     "id": "bayarsaikhan-altankhuu-gantumur-poisson-solvers-2026",
     "type": "journal-article",
     "title": "Solving the Two-Dimensional Poisson Equation by the Finite-Difference Method (A comparative study of some simple methods in Python)",
+    "titleHtml": "Solving the Two-Dimensional Poisson Equation by the Finite-Difference Method",
     "authorIds": [
       "bayarsaikhan-altankhuu",
       "tsogtgerel-gantumur"
@@ -777,8 +848,7 @@
         "self": true,
         "url": "https://gantemur.github.io"
       }
-    ],
-    "titleHtml": "Solving the Two-Dimensional Poisson Equation by the Finite-Difference Method"
+    ]
   },
   {
     "id": "gantumur-dynamical-lattice-regulators-jhep-2026",
